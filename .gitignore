@@ -1,0 +1,12 @@
+# Ignore Python environment dependencies
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+
+# Ignore React node environment packages
+frontend/node_modules/
+frontend/dist/
+
+# Ignore local environment keys or system configurations
+.env
+.DS_Store
